@@ -1,0 +1,16 @@
+fastapi>=0.100.0
+uvicorn[standard]
+SQLAlchemy
+pydantic>=2
+pydantic-settings
+python-multipart
+passlib[bcrypt]
+bcrypt==3.2.2
+PyMySQL
+python-jose[cryptography]
+opencv-python
+pandas
+openpyxl
+reportlab
+python-dotenv
+
